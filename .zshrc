@@ -98,6 +98,7 @@ alias rpi="ssh akul@akuls-rpi4b"
 alias ieee="cd ~/repos/PurdueRepos/IEEE"
 alias alienware="ssh -X goyal186@172.30.72.197"
 alias alienware_admin="ssh -X goyal186_admin@172.30.72.197"
+eval $(thefuck --alias)
 # ---------------------------------------------------------------------
 
 # --- ENGR13300 auto-venv setup ---------------------------------------------
